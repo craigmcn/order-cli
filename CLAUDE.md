@@ -109,7 +109,7 @@ One review finding *was* folded into this PR: `engines.node` was tightened from 
 
 ## Open items
 
-- **Dependency major-version sweep**: `chai`, `eslint`, `mocha`, `sinon`, `clipboardy`, `yargs` all have major releases available beyond what this session bumped (see the 2026-07-24 checkpoint above for current vs. latest). `eslint` 9/10 requires migrating `.eslintrc.json` to flat config first — do that as its own piece of work rather than bundling it with an unrelated change.
+- **Dependency major-version sweep**: `chai`, `eslint`, `sinon`, `clipboardy`, `yargs` all have major releases available beyond what this session bumped (see the 2026-07-24 checkpoint above for current vs. latest; `mocha` moved to 12 in 2026-12 for a security fix). `eslint` 9/10 requires migrating `.eslintrc.json` to flat config first — do that as its own piece of work rather than bundling it with an unrelated change.
 - **Future**: review `--help` output (top-level and per-subcommand) for consistency now that `init`/`set`/`rm`/`show` exist alongside the default command — e.g. whether `-g/--group` is described the same way everywhere it appears, whether `order --help` and `order set --help` read coherently as a set.
 - Whether to revisit the `yarn` `engines` floor beyond the Classic patch bump made this session (e.g. a Yarn 4 migration) is an open question, not a decision — no strong signal either way yet.
 - [#10](https://github.com/craigmcn/order-cli/issues/10) and [#11](https://github.com/craigmcn/order-cli/issues/11) — pre-existing bugs surfaced by Copilot's review of PR #9, not yet fixed.
