@@ -12,6 +12,9 @@ and their commit history for that history.
 
 ## [Unreleased]
 
+### Security
+- Refreshed `yarn.lock` and moved `mocha` 10 → 12 (dev only) to clear Dependabot alerts (brace-expansion, braces, cross-spawn, flatted, js-yaml, picomatch, serialize-javascript). Scoped resolutions move `mocha`'s and `c8`'s `glob` to 14 and `minimatch` to 11, since glob 13 has no patched release.
+
 ## [0.6.1] - 2026-08-07
 
 ### Fixed
